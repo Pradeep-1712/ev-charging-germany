@@ -1,0 +1,401 @@
+district_code,district_type,district,area_km2,population,state,is_city,stations,points,fast_points,very_fast_points,people_per_km2,points_per_10k,fast_per_10k,fast_share
+01001,Kreisfreie Stadt,"Flensburg, Stadt",56.73,96326,Schleswig-Holstein,True,185,359,103,80,1698.0,37.27,10.69,28.7
+01002,Kreisfreie Stadt,"Kiel, Landeshauptstadt",118.65,252668,Schleswig-Holstein,True,318,588,164,134,2129.5,23.27,6.49,27.9
+01003,Kreisfreie Stadt,"Lübeck, Hansestadt",214.19,216889,Schleswig-Holstein,True,399,766,228,160,1012.6,35.32,10.51,29.8
+01004,Kreisfreie Stadt,"Neumünster, Stadt",71.66,79809,Schleswig-Holstein,True,190,330,102,84,1113.7,41.35,12.78,30.9
+01051,Kreis,Dithmarschen,1428.17,133460,Schleswig-Holstein,False,252,484,82,56,93.4,36.27,6.14,16.9
+01053,Kreis,Herzogtum Lauenburg,1263.06,206235,Schleswig-Holstein,False,196,375,121,94,163.3,18.18,5.87,32.3
+01054,Kreis,Nordfriesland,2083.56,170029,Schleswig-Holstein,False,502,826,168,120,81.6,48.58,9.88,20.3
+01055,Kreis,Ostholstein,1393.02,201472,Schleswig-Holstein,False,426,812,257,150,144.6,40.3,12.76,31.7
+01056,Kreis,Pinneberg,664.25,325223,Schleswig-Holstein,False,338,640,234,148,489.6,19.68,7.2,36.6
+01057,Kreis,Plön,1083.56,130609,Schleswig-Holstein,False,177,332,80,71,120.5,25.42,6.13,24.1
+01058,Kreis,Rendsburg-Eckernförde,2189.79,278058,Schleswig-Holstein,False,381,747,148,107,127.0,26.86,5.32,19.8
+01059,Kreis,Schleswig-Flensburg,2071.28,205472,Schleswig-Holstein,False,392,698,257,229,99.2,33.97,12.51,36.8
+01060,Kreis,Segeberg,1344.47,283562,Schleswig-Holstein,False,299,534,196,154,210.9,18.83,6.91,36.7
+01061,Kreis,Steinburg,1055.7,132731,Schleswig-Holstein,False,115,221,69,46,125.7,16.65,5.2,31.2
+01062,Kreis,Stormarn,766.22,246974,Schleswig-Holstein,False,369,677,243,191,322.3,27.41,9.84,35.9
+02000,Kreisfreie Stadt,"Hamburg, Freie und Hansestadt",755.09,1862565,Hamburg,True,3635,6544,1001,884,2466.7,35.13,5.37,15.3
+03101,Kreisfreie Stadt,"Braunschweig, Stadt",192.7,252962,Niedersachsen,True,704,1264,248,156,1312.7,49.97,9.8,19.6
+03102,Kreisfreie Stadt,"Salzgitter, Stadt",224.48,104970,Niedersachsen,True,181,352,86,58,467.6,33.53,8.19,24.4
+03103,Kreisfreie Stadt,"Wolfsburg, Stadt",204.62,129560,Niedersachsen,True,664,1176,152,122,633.2,90.77,11.73,12.9
+03151,Landkreis,Gifhorn,1567.57,175943,Niedersachsen,False,187,333,91,74,112.2,18.93,5.17,27.3
+03153,Landkreis,Goslar,966.72,126775,Niedersachsen,False,187,324,117,72,131.1,25.56,9.23,36.1
+03154,Landkreis,Helmstedt,676.12,90227,Niedersachsen,False,103,187,115,106,133.4,20.73,12.75,61.5
+03155,Landkreis,Northeim,1268.77,125623,Niedersachsen,False,257,434,196,162,99.0,34.55,15.6,45.2
+03157,Landkreis,Peine,536.5,137045,Niedersachsen,False,148,240,114,98,255.4,17.51,8.32,47.5
+03158,Landkreis,Wolfenbüttel,724.32,118290,Niedersachsen,False,86,148,86,70,163.3,12.51,7.27,58.1
+03159,Landkreis,Göttingen,1755.41,328028,Niedersachsen,False,378,694,223,169,186.9,21.16,6.8,32.1
+03241,Landkreis,Region Hannover,2297.13,1140888,Niedersachsen,False,2063,3806,915,683,496.7,33.36,8.02,24.0
+03251,Landkreis,Diepholz,1991.02,221202,Niedersachsen,False,333,592,199,162,111.1,26.76,9.0,33.6
+03252,Landkreis,Hameln-Pyrmont,797.53,150203,Niedersachsen,False,129,236,63,35,188.3,15.71,4.19,26.7
+03254,Landkreis,Hildesheim,1208.33,267506,Niedersachsen,False,325,648,236,152,221.4,24.22,8.82,36.4
+03255,Landkreis,Holzminden,694.27,65581,Niedersachsen,False,50,92,20,14,94.5,14.03,3.05,21.7
+03256,Landkreis,Nienburg (Weser),1400.81,121468,Niedersachsen,False,144,258,51,24,86.7,21.24,4.2,19.8
+03257,Landkreis,Schaumburg,675.67,156841,Niedersachsen,False,204,379,148,106,232.1,24.16,9.44,39.1
+03351,Landkreis,Celle,1550.83,172449,Niedersachsen,False,212,384,95,65,111.2,22.27,5.51,24.7
+03352,Landkreis,Cuxhaven,2058.96,198842,Niedersachsen,False,193,337,159,100,96.6,16.95,8.0,47.2
+03353,Landkreis,Harburg,1248.45,265864,Niedersachsen,False,285,499,218,183,213.0,18.77,8.2,43.7
+03354,Landkreis,Lüchow-Dannenberg,1227.31,46502,Niedersachsen,False,38,82,23,16,37.9,17.63,4.95,28.0
+03355,Landkreis,Lüneburg,1327.83,179448,Niedersachsen,False,196,393,89,72,135.1,21.9,4.96,22.6
+03356,Landkreis,Osterholz,652.67,113598,Niedersachsen,False,130,258,113,64,174.1,22.71,9.95,43.8
+03357,Landkreis,Rotenburg (Wümme),2074.76,165904,Niedersachsen,False,259,462,234,186,80.0,27.85,14.1,50.6
+03358,Landkreis,Heidekreis,1881.46,141321,Niedersachsen,False,332,578,322,285,75.1,40.9,22.79,55.7
+03359,Landkreis,Stade,1267.38,207700,Niedersachsen,False,217,410,100,71,163.9,19.74,4.81,24.4
+03360,Landkreis,Uelzen,1462.6,91638,Niedersachsen,False,86,156,48,26,62.7,17.02,5.24,30.8
+03361,Landkreis,Verden,789.33,138626,Niedersachsen,False,189,320,151,134,175.6,23.08,10.89,47.2
+03401,Kreisfreie Stadt,"Delmenhorst, Stadt",62.45,81406,Niedersachsen,True,93,159,66,59,1303.5,19.53,8.11,41.5
+03402,Kreisfreie Stadt,"Emden, Stadt",112.34,49202,Niedersachsen,True,113,225,40,26,438.0,45.73,8.13,17.8
+03403,Kreisfreie Stadt,"Oldenburg (Oldenburg), Stadt",103.09,176614,Niedersachsen,True,226,375,188,144,1713.2,21.23,10.64,50.1
+03404,Kreisfreie Stadt,"Osnabrück, Stadt",119.8,166057,Niedersachsen,True,312,589,176,124,1386.1,35.47,10.6,29.9
+03405,Kreisfreie Stadt,"Wilhelmshaven, Stadt",107.11,75745,Niedersachsen,True,60,124,58,36,707.2,16.37,7.66,46.8
+03451,Landkreis,Ammerland,730.65,127751,Niedersachsen,False,151,273,130,72,174.8,21.37,10.18,47.6
+03452,Landkreis,Aurich,1287.35,188816,Niedersachsen,False,210,365,143,93,146.7,19.33,7.57,39.2
+03453,Landkreis,Cloppenburg,1420.34,177025,Niedersachsen,False,307,584,215,152,124.6,32.99,12.15,36.8
+03454,Landkreis,Emsland,2883.67,334539,Niedersachsen,False,695,1235,466,339,116.0,36.92,13.93,37.7
+03455,Landkreis,Friesland,609.52,100411,Niedersachsen,False,140,250,79,42,164.7,24.9,7.87,31.6
+03456,Landkreis,Grafschaft Bentheim,981.79,144543,Niedersachsen,False,202,375,165,94,147.2,25.94,11.42,44.0
+03457,Landkreis,Leer,1085.72,169103,Niedersachsen,False,179,332,199,139,155.8,19.63,11.77,59.9
+03458,Landkreis,Oldenburg,1064.83,132008,Niedersachsen,False,141,235,90,49,124.0,17.8,6.82,38.3
+03459,Landkreis,Osnabrück,2121.8,354821,Niedersachsen,False,417,778,270,176,167.2,21.93,7.61,34.7
+03460,Landkreis,Vechta,814.21,146539,Niedersachsen,False,269,434,138,114,180.0,29.62,9.42,31.8
+03461,Landkreis,Wesermarsch,824.78,88936,Niedersachsen,False,142,255,58,28,107.8,28.67,6.52,22.7
+03462,Landkreis,Wittmund,656.86,55969,Niedersachsen,False,62,126,45,26,85.2,22.51,8.04,35.7
+04011,Kreisfreie Stadt,"Bremen, Stadt",326.17,586271,Bremen,True,825,1459,281,183,1797.4,24.89,4.79,19.3
+04012,Kreisfreie Stadt,"Bremerhaven, Stadt",93.77,118610,Bremen,True,118,219,98,68,1264.9,18.46,8.26,44.7
+05111,Kreisfreie Stadt,"Düsseldorf, Stadt",217.41,618685,Nordrhein-Westfalen,True,1521,2679,250,197,2845.7,43.3,4.04,9.3
+05112,Kreisfreie Stadt,"Duisburg, Stadt",232.84,502270,Nordrhein-Westfalen,True,687,1226,268,139,2157.1,24.41,5.34,21.9
+05113,Kreisfreie Stadt,"Essen, Stadt",210.34,574682,Nordrhein-Westfalen,True,689,1228,259,196,2732.2,21.37,4.51,21.1
+05114,Kreisfreie Stadt,"Krefeld, Stadt",137.78,231406,Nordrhein-Westfalen,True,151,280,107,76,1679.5,12.1,4.62,38.2
+05116,Kreisfreie Stadt,"Mönchengladbach, Stadt",170.47,267213,Nordrhein-Westfalen,True,392,790,201,150,1567.5,29.56,7.52,25.4
+05117,Kreisfreie Stadt,"Mülheim an der Ruhr, Stadt",91.28,173050,Nordrhein-Westfalen,True,222,420,93,74,1895.8,24.27,5.37,22.1
+05119,Kreisfreie Stadt,"Oberhausen, Stadt",77.09,213646,Nordrhein-Westfalen,True,404,690,127,116,2771.4,32.3,5.94,18.4
+05120,Kreisfreie Stadt,"Remscheid, Stadt",74.52,113828,Nordrhein-Westfalen,True,123,229,62,46,1527.5,20.12,5.45,27.1
+05122,Kreisfreie Stadt,"Solingen, Klingenstadt",89.54,165626,Nordrhein-Westfalen,True,244,406,93,72,1849.7,24.51,5.62,22.9
+05124,Kreisfreie Stadt,"Wuppertal, Stadt",168.39,358193,Nordrhein-Westfalen,True,273,496,124,100,2127.2,13.85,3.46,25.0
+05154,Kreis,Kleve,1232.99,322018,Nordrhein-Westfalen,False,383,734,159,115,261.2,22.79,4.94,21.7
+05158,Kreis,Mettmann,407.22,490910,Nordrhein-Westfalen,False,755,1437,320,244,1205.5,29.27,6.52,22.3
+05162,Kreis,Rhein-Kreis Neuss,576.44,457077,Nordrhein-Westfalen,False,520,1008,286,208,792.9,22.05,6.26,28.4
+05166,Kreis,Viersen,563.28,297857,Nordrhein-Westfalen,False,388,756,196,151,528.8,25.38,6.58,25.9
+05170,Kreis,Wesel,1042.76,457918,Nordrhein-Westfalen,False,648,1177,361,279,439.1,25.7,7.88,30.7
+05314,Kreisfreie Stadt,"Bonn, Stadt",141.06,323336,Nordrhein-Westfalen,True,635,1256,208,147,2292.2,38.85,6.43,16.6
+05315,Kreisfreie Stadt,"Köln, Stadt",405.02,1024621,Nordrhein-Westfalen,True,1501,2742,599,321,2529.8,26.76,5.85,21.8
+05316,Kreisfreie Stadt,"Leverkusen, Stadt",78.87,168581,Nordrhein-Westfalen,True,202,340,48,36,2137.5,20.17,2.85,14.1
+05334,Kreis,Städteregion Aachen,706.91,582410,Nordrhein-Westfalen,False,1009,1832,475,321,823.9,31.46,8.16,25.9
+05358,Kreis,Düren,941.49,279285,Nordrhein-Westfalen,False,458,766,164,128,296.6,27.43,5.87,21.4
+05362,Kreis,Rhein-Erft-Kreis,704.7,477988,Nordrhein-Westfalen,False,438,797,329,268,678.3,16.67,6.88,41.3
+05366,Kreis,Euskirchen,1248.73,202609,Nordrhein-Westfalen,False,202,386,126,108,162.3,19.05,6.22,32.6
+05370,Kreis,Heinsberg,627.91,263681,Nordrhein-Westfalen,False,296,588,172,134,419.9,22.3,6.52,29.3
+05374,Kreis,Oberbergischer Kreis,918.85,274057,Nordrhein-Westfalen,False,238,452,164,122,298.3,16.49,5.98,36.3
+05378,Kreis,Rheinisch-Bergischer Kreis,437.32,284273,Nordrhein-Westfalen,False,297,543,130,103,650.0,19.1,4.57,23.9
+05382,Kreis,Rhein-Sieg-Kreis,1153.21,605441,Nordrhein-Westfalen,False,567,1032,343,283,525.0,17.05,5.67,33.2
+05512,Kreisfreie Stadt,"Bottrop, Stadt",100.61,118535,Nordrhein-Westfalen,True,131,258,47,34,1178.2,21.77,3.97,18.2
+05513,Kreisfreie Stadt,"Gelsenkirchen, Stadt",104.94,267930,Nordrhein-Westfalen,True,241,479,151,122,2553.2,17.88,5.64,31.5
+05515,Kreisfreie Stadt,"Münster, Stadt",303.28,308258,Nordrhein-Westfalen,True,450,831,165,114,1016.4,26.96,5.35,19.9
+05554,Kreis,Borken,1420.99,380796,Nordrhein-Westfalen,False,736,1428,224,163,268.0,37.5,5.88,15.7
+05558,Kreis,Coesfeld,1112.04,227859,Nordrhein-Westfalen,False,289,521,163,114,204.9,22.87,7.15,31.3
+05562,Kreis,Recklinghausen,761.31,621305,Nordrhein-Westfalen,False,601,1096,304,210,816.1,17.64,4.89,27.7
+05566,Kreis,Steinfurt,1795.75,451712,Nordrhein-Westfalen,False,489,939,280,204,251.5,20.79,6.2,29.8
+05570,Kreis,Warendorf,1319.42,282639,Nordrhein-Westfalen,False,335,645,203,108,214.2,22.82,7.18,31.5
+05711,Kreisfreie Stadt,"Bielefeld, Stadt",258.83,331605,Nordrhein-Westfalen,True,400,731,239,133,1281.2,22.04,7.21,32.7
+05754,Kreis,Gütersloh,969.21,363982,Nordrhein-Westfalen,False,429,841,223,136,375.5,23.11,6.13,26.5
+05758,Kreis,Herford,450.4,254404,Nordrhein-Westfalen,False,228,438,192,133,564.8,17.22,7.55,43.8
+05762,Kreis,Höxter,1201.42,139252,Nordrhein-Westfalen,False,177,355,123,82,115.9,25.49,8.83,34.6
+05766,Kreis,Lippe,1246.21,347149,Nordrhein-Westfalen,False,320,570,136,86,278.6,16.42,3.92,23.9
+05770,Kreis,Minden-Lübbecke,1152.41,320557,Nordrhein-Westfalen,False,293,539,214,164,278.2,16.81,6.68,39.7
+05774,Kreis,Paderborn,1246.8,315912,Nordrhein-Westfalen,False,536,1023,271,195,253.4,32.38,8.58,26.5
+05911,Kreisfreie Stadt,"Bochum, Stadt",145.66,358676,Nordrhein-Westfalen,True,620,1014,316,241,2462.4,28.27,8.81,31.2
+05913,Kreisfreie Stadt,"Dortmund, Stadt",280.71,603462,Nordrhein-Westfalen,True,928,1400,376,253,2149.8,23.2,6.23,26.9
+05914,Kreisfreie Stadt,"Hagen, Stadt der FernUniversität",160.45,190384,Nordrhein-Westfalen,True,167,307,98,81,1186.6,16.13,5.15,31.9
+05915,Kreisfreie Stadt,"Hamm, Stadt",226.43,179968,Nordrhein-Westfalen,True,217,419,78,54,794.8,23.28,4.33,18.6
+05916,Kreisfreie Stadt,"Herne, Stadt",51.42,155851,Nordrhein-Westfalen,True,123,220,63,49,3030.9,14.12,4.04,28.6
+05954,Kreis,Ennepe-Ruhr-Kreis,409.64,314167,Nordrhein-Westfalen,False,322,592,123,84,766.9,18.84,3.92,20.8
+05958,Kreis,Hochsauerlandkreis,1960.17,260843,Nordrhein-Westfalen,False,346,617,152,111,133.1,23.65,5.83,24.6
+05962,Kreis,Märkischer Kreis,1061.09,408046,Nordrhein-Westfalen,False,381,717,177,139,384.6,17.57,4.34,24.7
+05966,Kreis,Olpe,712.11,132346,Nordrhein-Westfalen,False,117,209,52,40,185.9,15.79,3.93,24.9
+05970,Kreis,Siegen-Wittgenstein,1132.89,274074,Nordrhein-Westfalen,False,243,457,178,123,241.9,16.67,6.49,38.9
+05974,Kreis,Soest,1328.64,300297,Nordrhein-Westfalen,False,391,747,220,161,226.0,24.88,7.33,29.5
+05978,Kreis,Unna,543.21,393784,Nordrhein-Westfalen,False,492,920,317,274,724.9,23.36,8.05,34.5
+06411,Kreisfreie Stadt,"Darmstadt, Wissenschaftsstadt",122.07,167029,Hessen,True,181,347,62,44,1368.3,20.77,3.71,17.9
+06412,Kreisfreie Stadt,"Frankfurt am Main, Stadt",248.31,756021,Hessen,True,1388,2265,260,210,3044.7,29.96,3.44,11.5
+06413,Kreisfreie Stadt,"Offenbach am Main, Stadt",44.88,132746,Hessen,True,117,176,18,16,2957.8,13.26,1.36,10.2
+06414,Kreisfreie Stadt,"Wiesbaden, Landeshauptstadt",203.87,288850,Hessen,True,765,1413,243,170,1416.8,48.92,8.41,17.2
+06431,Landkreis,Bergstraße,719.47,274169,Hessen,False,385,681,231,190,381.1,24.84,8.43,33.9
+06432,Landkreis,Darmstadt-Dieburg,658.64,302021,Hessen,False,367,687,215,161,458.6,22.75,7.12,31.3
+06433,Landkreis,Groß-Gerau,453.03,268310,Hessen,False,668,1285,148,132,592.3,47.89,5.52,11.5
+06434,Landkreis,Hochtaunuskreis,481.84,241664,Hessen,False,225,417,95,56,501.5,17.26,3.93,22.8
+06435,Landkreis,Main-Kinzig-Kreis,1397.32,420914,Hessen,False,596,1004,391,337,301.2,23.85,9.29,38.9
+06436,Landkreis,Main-Taunus-Kreis,222.53,238775,Hessen,False,362,667,237,194,1073.0,27.93,9.93,35.5
+06437,Landkreis,Odenwaldkreis,623.97,93846,Hessen,False,78,151,17,10,150.4,16.09,1.81,11.3
+06438,Landkreis,Offenbach,356.24,358022,Hessen,False,378,714,163,126,1005.0,19.94,4.55,22.8
+06439,Landkreis,Rheingau-Taunus-Kreis,811.4,185651,Hessen,False,201,380,99,72,228.8,20.47,5.33,26.1
+06440,Landkreis,Wetteraukreis,1100.66,311593,Hessen,False,365,640,169,136,283.1,20.54,5.42,26.4
+06531,Landkreis,Gießen,854.56,268418,Hessen,False,382,674,226,176,314.1,25.11,8.42,33.5
+06532,Landkreis,Lahn-Dill-Kreis,1066.3,254074,Hessen,False,310,531,279,236,238.3,20.9,10.98,52.5
+06533,Landkreis,Limburg-Weilburg,738.44,173830,Hessen,False,242,426,178,156,235.4,24.51,10.24,41.8
+06534,Landkreis,Marburg-Biedenkopf,1262.37,242805,Hessen,False,280,544,185,140,192.3,22.4,7.62,34.0
+06535,Landkreis,Vogelsbergkreis,1458.91,101163,Hessen,False,156,273,135,117,69.3,26.99,13.34,49.5
+06611,Kreisfreie Stadt,"Kassel, documenta-Stadt",106.79,197230,Hessen,True,326,694,158,108,1846.9,35.19,8.01,22.8
+06631,Landkreis,Fulda,1380.41,222283,Hessen,False,433,765,162,128,161.0,34.42,7.29,21.2
+06632,Landkreis,Hersfeld-Rotenburg,1097.77,117414,Hessen,False,197,335,232,200,107.0,28.53,19.76,69.3
+06633,Landkreis,Kassel,1293.31,231073,Hessen,False,348,688,250,196,178.7,29.77,10.82,36.3
+06634,Landkreis,Schwalm-Eder-Kreis,1539.01,180071,Hessen,False,265,444,257,212,117.0,24.66,14.27,57.9
+06635,Landkreis,Waldeck-Frankenberg,1848.7,155126,Hessen,False,252,444,143,106,83.9,28.62,9.22,32.2
+06636,Landkreis,Werra-Meißner-Kreis,1024.83,97695,Hessen,False,97,169,97,72,95.3,17.3,9.93,57.4
+07111,Kreisfreie Stadt,"Koblenz, kreisfreie Stadt",105.25,113378,Rheinland-Pfalz,True,221,426,195,160,1077.2,37.57,17.2,45.8
+07131,Landkreis,Ahrweiler,787.03,129353,Rheinland-Pfalz,False,178,288,78,52,164.4,22.26,6.03,27.1
+07132,Landkreis,Altenkirchen (Westerwald),642.38,132125,Rheinland-Pfalz,False,92,159,83,64,205.7,12.03,6.28,52.2
+07133,Landkreis,Bad Kreuznach,863.89,164748,Rheinland-Pfalz,False,157,272,90,80,190.7,16.51,5.46,33.1
+07134,Landkreis,Birkenfeld,776.83,82611,Rheinland-Pfalz,False,63,111,50,42,106.3,13.44,6.05,45.0
+07135,Landkreis,Cochem-Zell,692.44,61608,Rheinland-Pfalz,False,81,139,23,16,89.0,22.56,3.73,16.5
+07137,Landkreis,Mayen-Koblenz,817.72,217228,Rheinland-Pfalz,False,230,439,161,118,265.7,20.21,7.41,36.7
+07138,Landkreis,Neuwied,627.06,189061,Rheinland-Pfalz,False,198,335,208,178,301.5,17.72,11.0,62.1
+07140,Landkreis,Rhein-Hunsrück-Kreis,991.06,106705,Rheinland-Pfalz,False,156,256,123,120,107.7,23.99,11.53,48.0
+07141,Landkreis,Rhein-Lahn-Kreis,782.24,125588,Rheinland-Pfalz,False,97,182,56,44,160.5,14.49,4.46,30.8
+07143,Landkreis,Westerwaldkreis,989.04,207803,Rheinland-Pfalz,False,283,484,234,179,210.1,23.29,11.26,48.3
+07211,Kreisfreie Stadt,"Trier, kreisfreie Stadt",117.06,104342,Rheinland-Pfalz,True,115,205,74,60,891.4,19.65,7.09,36.1
+07231,Landkreis,Bernkastel-Wittlich,1167.93,113187,Rheinland-Pfalz,False,176,274,104,84,96.9,24.21,9.19,38.0
+07232,Landkreis,Eifelkreis Bitburg-Prüm,1626.95,99788,Rheinland-Pfalz,False,103,186,55,34,61.3,18.64,5.51,29.6
+07233,Landkreis,Vulkaneifel,911.64,59313,Rheinland-Pfalz,False,114,188,25,22,65.1,31.7,4.21,13.3
+07235,Landkreis,Trier-Saarburg,1102.24,148953,Rheinland-Pfalz,False,160,298,84,67,135.1,20.01,5.64,28.2
+07311,Kreisfreie Stadt,"Frankenthal (Pfalz), kreisfreie Stadt",43.88,48140,Rheinland-Pfalz,True,42,77,28,22,1097.1,16.0,5.82,36.4
+07312,Kreisfreie Stadt,"Kaiserslautern, kreisfreie Stadt",139.7,100426,Rheinland-Pfalz,True,198,358,166,106,718.9,35.65,16.53,46.4
+07313,Kreisfreie Stadt,"Landau in der Pfalz, kreisfreie Stadt",82.94,48209,Rheinland-Pfalz,True,80,166,42,26,581.3,34.43,8.71,25.3
+07314,Kreisfreie Stadt,"Ludwigshafen am Rhein, kreisfreie Stadt",77.43,177222,Rheinland-Pfalz,True,226,359,134,93,2288.8,20.26,7.56,37.3
+07315,Kreisfreie Stadt,"Mainz, kreisfreie Stadt",97.73,224684,Rheinland-Pfalz,True,333,575,106,84,2299.0,25.59,4.72,18.4
+07316,Kreisfreie Stadt,"Neustadt an der Weinstraße, kreisfreie Stadt",117.09,52945,Rheinland-Pfalz,True,72,144,47,39,452.2,27.2,8.88,32.6
+07317,Kreisfreie Stadt,"Pirmasens, kreisfreie Stadt",61.35,39761,Rheinland-Pfalz,True,27,52,25,20,648.1,13.08,6.29,48.1
+07318,Kreisfreie Stadt,"Speyer, kreisfreie Stadt",42.71,49564,Rheinland-Pfalz,True,118,178,38,33,1160.5,35.91,7.67,21.3
+07319,Kreisfreie Stadt,"Worms, kreisfreie Stadt",108.73,86753,Rheinland-Pfalz,True,58,103,63,54,797.9,11.87,7.26,61.2
+07320,Kreisfreie Stadt,"Zweibrücken, kreisfreie Stadt",70.64,33323,Rheinland-Pfalz,True,89,180,84,66,471.7,54.02,25.21,46.7
+07331,Landkreis,Alzey-Worms,588.07,131238,Rheinland-Pfalz,False,132,218,104,90,223.2,16.61,7.92,47.7
+07332,Landkreis,Bad Dürkheim,594.64,134329,Rheinland-Pfalz,False,104,196,78,51,225.9,14.59,5.81,39.8
+07333,Landkreis,Donnersbergkreis,645.41,74783,Rheinland-Pfalz,False,60,116,39,24,115.9,15.51,5.22,33.6
+07334,Landkreis,Germersheim,463.32,131383,Rheinland-Pfalz,False,80,154,97,63,283.6,11.72,7.38,63.0
+07335,Landkreis,Kaiserslautern,640.0,106343,Rheinland-Pfalz,False,76,149,74,42,166.2,14.01,6.96,49.7
+07336,Landkreis,Kusel,573.61,69334,Rheinland-Pfalz,False,32,60,21,8,120.9,8.65,3.03,35.0
+07337,Landkreis,Südliche Weinstraße,639.93,113031,Rheinland-Pfalz,False,91,176,64,34,176.6,15.57,5.66,36.4
+07338,Landkreis,Rhein-Pfalz-Kreis,304.99,155882,Rheinland-Pfalz,False,125,227,66,42,511.1,14.56,4.23,29.1
+07339,Landkreis,Mainz-Bingen,605.33,206454,Rheinland-Pfalz,False,229,403,166,146,341.1,19.52,8.04,41.2
+07340,Landkreis,Südwestpfalz,953.52,89974,Rheinland-Pfalz,False,52,93,34,19,94.4,10.34,3.78,36.6
+08111,Stadtkreis,"Stuttgart, Stadtkreis",207.33,612663,Baden-Württemberg,True,2429,4322,260,159,2955.0,70.54,4.24,6.0
+08115,Landkreis,Böblingen,617.77,395167,Baden-Württemberg,False,1136,2060,267,199,639.7,52.13,6.76,13.0
+08116,Landkreis,Esslingen,641.28,536601,Baden-Württemberg,False,750,1411,209,141,836.8,26.3,3.89,14.8
+08117,Landkreis,Göppingen,642.34,258809,Baden-Württemberg,False,465,882,155,108,402.9,34.08,5.99,17.6
+08118,Landkreis,Ludwigsburg,686.77,535374,Baden-Württemberg,False,759,1451,226,138,779.6,27.1,4.22,15.6
+08119,Landkreis,Rems-Murr-Kreis,858.08,440696,Baden-Württemberg,False,621,1119,206,147,513.6,25.39,4.67,18.4
+08121,Stadtkreis,"Heilbronn, Stadtkreis",99.89,131986,Baden-Württemberg,True,396,834,67,51,1321.3,63.19,5.08,8.0
+08125,Landkreis,Heilbronn,1099.91,353877,Baden-Württemberg,False,680,1275,243,193,321.7,36.03,6.87,19.1
+08126,Landkreis,Hohenlohekreis,776.75,115644,Baden-Württemberg,False,316,621,146,121,148.9,53.7,12.62,23.5
+08127,Landkreis,Schwäbisch Hall,1484.08,200902,Baden-Württemberg,False,322,594,89,75,135.4,29.57,4.43,15.0
+08128,Landkreis,Main-Tauber-Kreis,1304.12,133169,Baden-Württemberg,False,267,509,143,116,102.1,38.22,10.74,28.1
+08135,Landkreis,Heidenheim,627.13,135235,Baden-Württemberg,False,130,232,82,61,215.6,17.16,6.06,35.3
+08136,Landkreis,Ostalbkreis,1511.39,317427,Baden-Württemberg,False,510,930,171,136,210.0,29.3,5.39,18.4
+08211,Stadtkreis,"Baden-Baden, Stadtkreis",140.19,56881,Baden-Württemberg,True,111,180,38,28,405.7,31.65,6.68,21.1
+08212,Stadtkreis,"Karlsruhe, Stadtkreis",173.42,309050,Baden-Württemberg,True,366,710,230,195,1782.1,22.97,7.44,32.4
+08215,Landkreis,Karlsruhe,1084.98,456264,Baden-Württemberg,False,551,1086,276,196,420.5,23.8,6.05,25.4
+08216,Landkreis,Rastatt,738.43,230737,Baden-Württemberg,False,322,632,110,51,312.5,27.39,4.77,17.4
+08221,Stadtkreis,"Heidelberg, Stadtkreis",108.83,155756,Baden-Württemberg,True,439,833,64,50,1431.2,53.48,4.11,7.7
+08222,Stadtkreis,"Mannheim, Stadtkreis",144.97,318035,Baden-Württemberg,True,526,893,231,180,2193.8,28.08,7.26,25.9
+08225,Landkreis,Neckar-Odenwald-Kreis,1125.95,145263,Baden-Württemberg,False,188,345,75,46,129.0,23.75,5.16,21.7
+08226,Landkreis,Rhein-Neckar-Kreis,1061.55,558561,Baden-Württemberg,False,668,1240,469,332,526.2,22.2,8.4,37.8
+08231,Stadtkreis,"Pforzheim, Stadtkreis",97.99,134912,Baden-Württemberg,True,185,349,91,60,1376.8,25.87,6.75,26.1
+08235,Landkreis,Calw,797.29,161251,Baden-Württemberg,False,267,444,22,10,202.2,27.53,1.36,5.0
+08236,Landkreis,Enzkreis,573.6,199745,Baden-Württemberg,False,218,406,84,47,348.2,20.33,4.21,20.7
+08237,Landkreis,Freudenstadt,870.4,121958,Baden-Württemberg,False,221,415,103,75,140.1,34.03,8.45,24.8
+08311,Stadtkreis,"Freiburg im Breisgau, Stadtkreis",153.04,237460,Baden-Württemberg,True,482,871,157,103,1551.6,36.68,6.61,18.0
+08315,Landkreis,Breisgau-Hochschwarzwald,1378.32,272558,Baden-Württemberg,False,413,831,149,108,197.7,30.49,5.47,17.9
+08316,Landkreis,Emmendingen,679.8,169787,Baden-Württemberg,False,265,687,69,54,249.8,40.46,4.06,10.0
+08317,Landkreis,Ortenaukreis,1860.29,444858,Baden-Württemberg,False,761,1507,367,290,239.1,33.88,8.25,24.4
+08325,Landkreis,Rottweil,769.42,140237,Baden-Württemberg,False,216,374,110,76,182.3,26.67,7.84,29.4
+08326,Landkreis,Schwarzwald-Baar-Kreis,1025.34,214065,Baden-Württemberg,False,273,559,108,80,208.8,26.11,5.05,19.3
+08327,Landkreis,Tuttlingen,734.38,145208,Baden-Württemberg,False,187,377,64,38,197.7,25.96,4.41,17.0
+08335,Landkreis,Konstanz,817.98,291841,Baden-Württemberg,False,450,768,188,152,356.8,26.32,6.44,24.5
+08336,Landkreis,Lörrach,806.66,238263,Baden-Württemberg,False,260,505,131,98,295.4,21.2,5.5,25.9
+08337,Landkreis,Waldshut,1131.15,171579,Baden-Württemberg,False,230,477,94,55,151.7,27.8,5.48,19.7
+08415,Landkreis,Reutlingen,1092.48,293483,Baden-Württemberg,False,392,756,117,82,268.6,25.76,3.99,15.5
+08416,Landkreis,Tübingen,519.12,233546,Baden-Württemberg,False,388,701,114,82,449.9,30.02,4.88,16.3
+08417,Landkreis,Zollernalbkreis,917.58,193326,Baden-Württemberg,False,158,301,70,42,210.7,15.57,3.62,23.3
+08421,Stadtkreis,"Ulm, Stadtkreis",118.68,129882,Baden-Württemberg,True,366,663,108,78,1094.4,51.05,8.32,16.3
+08425,Landkreis,Alb-Donau-Kreis,1358.54,202354,Baden-Württemberg,False,620,867,174,136,148.9,42.85,8.6,20.1
+08426,Landkreis,Biberach,1409.52,207415,Baden-Württemberg,False,200,371,92,74,147.2,17.89,4.44,24.8
+08435,Landkreis,Bodenseekreis,664.77,220804,Baden-Württemberg,False,378,676,110,68,332.2,30.62,4.98,16.3
+08436,Landkreis,Ravensburg,1632.08,291102,Baden-Württemberg,False,620,1090,239,190,178.4,37.44,8.21,21.9
+08437,Landkreis,Sigmaringen,1204.24,132167,Baden-Württemberg,False,123,233,53,38,109.8,17.63,4.01,22.7
+09161,Kreisfreie Stadt,Ingolstadt,133.35,141185,Bayern,True,862,1536,215,178,1058.8,108.79,15.23,14.0
+09162,Kreisfreie Stadt,"München, Landeshauptstadt",310.7,1505005,Bayern,True,1754,3045,443,271,4843.9,20.23,2.94,14.5
+09163,Kreisfreie Stadt,Rosenheim,37.22,65274,Bayern,True,94,153,74,57,1753.7,23.44,11.34,48.4
+09171,Landkreis,Altötting,569.28,113938,Bayern,False,209,410,82,50,200.1,35.98,7.2,20.0
+09172,Landkreis,Berchtesgadener Land,839.83,105292,Bayern,False,208,398,91,62,125.4,37.8,8.64,22.9
+09173,Landkreis,Bad Tölz-Wolfratshausen,1110.67,130248,Bayern,False,205,371,76,41,117.3,28.48,5.84,20.5
+09174,Landkreis,Dachau,579.16,153595,Bayern,False,172,319,88,78,265.2,20.77,5.73,27.6
+09175,Landkreis,Ebersberg,549.39,144225,Bayern,False,236,429,120,102,262.5,29.75,8.32,28.0
+09176,Landkreis,Eichstätt,1213.85,135668,Bayern,False,248,427,133,86,111.8,31.47,9.8,31.1
+09177,Landkreis,Erding,870.74,140127,Bayern,False,203,414,120,96,160.9,29.54,8.56,29.0
+09178,Landkreis,Freising,799.85,184564,Bayern,False,483,888,198,165,230.7,48.11,10.73,22.3
+09179,Landkreis,Fürstenfeldbruck,434.8,218227,Bayern,False,279,507,141,72,501.9,23.23,6.46,27.8
+09180,Landkreis,Garmisch-Partenkirchen,1012.17,89296,Bayern,False,210,400,93,51,88.2,44.79,10.41,23.2
+09181,Landkreis,Landsberg am Lech,804.36,122107,Bayern,False,244,395,103,65,151.8,32.35,8.44,26.1
+09182,Landkreis,Miesbach,866.21,97152,Bayern,False,236,412,153,135,112.2,42.41,15.75,37.1
+09183,Landkreis,Mühldorf a.Inn,805.36,122037,Bayern,False,156,268,102,82,151.5,21.96,8.36,38.1
+09184,Landkreis,München,664.25,354396,Bayern,False,822,1440,270,199,533.5,40.63,7.62,18.8
+09185,Landkreis,Neuburg-Schrobenhausen,739.71,99364,Bayern,False,113,201,52,34,134.3,20.23,5.23,25.9
+09186,Landkreis,Pfaffenhofen a.d.Ilm,761.05,130781,Bayern,False,238,404,168,148,171.8,30.89,12.85,41.6
+09187,Landkreis,Rosenheim,1439.41,258637,Bayern,False,491,855,258,173,179.7,33.06,9.98,30.2
+09188,Landkreis,Starnberg,487.71,139329,Bayern,False,187,336,93,72,285.7,24.12,6.67,27.7
+09189,Landkreis,Traunstein,1533.76,175144,Bayern,False,288,545,160,101,114.2,31.12,9.14,29.4
+09190,Landkreis,Weilheim-Schongau,966.28,138957,Bayern,False,208,366,78,52,143.8,26.34,5.61,21.3
+09261,Kreisfreie Stadt,Landshut,65.83,71863,Bayern,True,99,188,44,24,1091.6,26.16,6.12,23.4
+09262,Kreisfreie Stadt,Passau,69.56,53039,Bayern,True,171,326,110,82,762.5,61.46,20.74,33.7
+09263,Kreisfreie Stadt,Straubing,67.59,49002,Bayern,True,73,141,41,26,725.0,28.77,8.37,29.1
+09271,Landkreis,Deggendorf,861.17,121844,Bayern,False,284,484,179,119,141.5,39.72,14.69,37.0
+09272,Landkreis,Freyung-Grafenau,983.85,78710,Bayern,False,182,316,36,10,80.0,40.15,4.57,11.4
+09273,Landkreis,Kelheim,1065.13,126037,Bayern,False,183,333,70,40,118.3,26.42,5.55,21.0
+09274,Landkreis,Landshut,1347.55,162170,Bayern,False,236,415,111,70,120.3,25.59,6.84,26.7
+09275,Landkreis,Passau,1530.1,194699,Bayern,False,391,723,172,68,127.2,37.13,8.83,23.8
+09276,Landkreis,Regen,974.78,77267,Bayern,False,126,234,50,22,79.3,30.28,6.47,21.4
+09277,Landkreis,Rottal-Inn,1281.2,120497,Bayern,False,117,221,69,48,94.1,18.34,5.73,31.2
+09278,Landkreis,Straubing-Bogen,1201.62,103041,Bayern,False,138,232,56,38,85.8,22.52,5.43,24.1
+09279,Landkreis,Dingolfing-Landau,877.58,101035,Bayern,False,230,358,112,88,115.1,35.43,11.09,31.3
+09361,Kreisfreie Stadt,Amberg,50.14,42553,Bayern,True,49,101,25,22,848.7,23.74,5.88,24.8
+09362,Kreisfreie Stadt,Regensburg,80.86,151389,Bayern,True,679,1049,141,90,1872.2,69.29,9.31,13.4
+09363,Kreisfreie Stadt,Weiden i.d.OPf.,70.57,42444,Bayern,True,60,119,43,36,601.4,28.04,10.13,36.1
+09371,Landkreis,Amberg-Sulzbach,1255.85,103982,Bayern,False,133,247,71,54,82.8,23.75,6.83,28.7
+09372,Landkreis,Cham,1526.83,128534,Bayern,False,147,280,97,53,84.2,21.78,7.55,34.6
+09373,Landkreis,Neumarkt i.d.OPf.,1343.96,138693,Bayern,False,228,401,107,82,103.2,28.91,7.71,26.7
+09374,Landkreis,Neustadt a.d.Waldnaab,1425.81,96049,Bayern,False,158,226,77,52,67.4,23.53,8.02,34.1
+09375,Landkreis,Regensburg,1391.65,196213,Bayern,False,287,537,225,201,141.0,27.37,11.47,41.9
+09376,Landkreis,Schwandorf,1458.34,149312,Bayern,False,221,411,172,155,102.4,27.53,11.52,41.8
+09377,Landkreis,Tirschenreuth,1084.25,72210,Bayern,False,121,189,51,44,66.6,26.17,7.06,27.0
+09461,Kreisfreie Stadt,Bamberg,54.62,77150,Bayern,True,177,254,39,36,1412.5,32.92,5.06,15.4
+09462,Kreisfreie Stadt,Bayreuth,66.89,72940,Bayern,True,149,267,93,78,1090.4,36.61,12.75,34.8
+09463,Kreisfreie Stadt,Coburg,48.29,41064,Bayern,True,66,130,66,46,850.4,31.66,16.07,50.8
+09464,Kreisfreie Stadt,Hof,58.02,46778,Bayern,True,72,133,46,34,806.2,28.43,9.83,34.6
+09471,Landkreis,Bamberg,1167.81,147777,Bayern,False,180,327,114,87,126.5,22.13,7.71,34.9
+09472,Landkreis,Bayreuth,1275.5,103215,Bayern,False,107,189,66,50,80.9,18.31,6.39,34.9
+09473,Landkreis,Coburg,590.42,84468,Bayern,False,86,156,68,50,143.1,18.47,8.05,43.6
+09474,Landkreis,Forchheim,642.83,116184,Bayern,False,156,285,94,86,180.7,24.53,8.09,33.0
+09475,Landkreis,Hof,892.52,92191,Bayern,False,168,278,123,101,103.3,30.15,13.34,44.2
+09476,Landkreis,Kronach,651.49,64545,Bayern,False,78,153,25,16,99.1,23.7,3.87,16.3
+09477,Landkreis,Kulmbach,658.33,71518,Bayern,False,139,253,149,129,108.6,35.38,20.83,58.9
+09478,Landkreis,Lichtenfels,519.94,67379,Bayern,False,54,97,34,25,129.6,14.4,5.05,35.1
+09479,Landkreis,Wunsiedel i.Fichtelgebirge,606.37,70549,Bayern,False,113,200,53,46,116.3,28.35,7.51,26.5
+09561,Kreisfreie Stadt,Ansbach,99.91,40742,Bayern,True,59,136,38,28,407.8,33.38,9.33,27.9
+09562,Kreisfreie Stadt,Erlangen,76.96,115928,Bayern,True,140,250,72,54,1506.3,21.57,6.21,28.8
+09563,Kreisfreie Stadt,Fürth,63.35,132036,Bayern,True,293,574,83,71,2084.2,43.47,6.29,14.5
+09564,Kreisfreie Stadt,Nürnberg,186.44,529508,Bayern,True,910,1824,264,228,2840.1,34.45,4.99,14.5
+09565,Kreisfreie Stadt,Schwabach,40.8,40835,Bayern,True,53,104,44,34,1000.9,25.47,10.78,42.3
+09571,Landkreis,Ansbach,1971.32,187633,Bayern,False,407,682,298,261,95.2,36.35,15.88,43.7
+09572,Landkreis,Erlangen-Höchstadt,564.55,138325,Bayern,False,326,643,116,98,245.0,46.48,8.39,18.0
+09573,Landkreis,Fürth,307.44,117719,Bayern,False,120,231,33,23,382.9,19.62,2.8,14.3
+09574,Landkreis,Nürnberger Land,799.52,168813,Bayern,False,259,454,198,170,211.1,26.89,11.73,43.6
+09575,Landkreis,Neustadt a.d.Aisch-Bad Windsheim,1267.45,101043,Bayern,False,174,327,68,62,79.7,32.36,6.73,20.8
+09576,Landkreis,Roth,895.16,128632,Bayern,False,230,414,141,114,143.7,32.18,10.96,34.1
+09577,Landkreis,Weißenburg-Gunzenhausen,970.78,94695,Bayern,False,130,252,48,25,97.5,26.61,5.07,19.0
+09661,Kreisfreie Stadt,Aschaffenburg,62.45,73091,Bayern,True,119,215,59,50,1170.4,29.42,8.07,27.4
+09662,Kreisfreie Stadt,Schweinfurt,35.7,54481,Bayern,True,124,232,106,91,1526.1,42.58,19.46,45.7
+09663,Kreisfreie Stadt,Würzburg,87.6,133258,Bayern,True,314,566,137,108,1521.2,42.47,10.28,24.2
+09671,Landkreis,Aschaffenburg,698.9,170945,Bayern,False,267,470,127,108,244.6,27.49,7.43,27.0
+09672,Landkreis,Bad Kissingen,1136.9,103489,Bayern,False,114,204,87,78,91.0,19.71,8.41,42.6
+09673,Landkreis,Rhön-Grabfeld,1021.68,79375,Bayern,False,101,200,91,46,77.7,25.2,11.46,45.5
+09674,Landkreis,Haßberge,956.19,83869,Bayern,False,116,194,81,70,87.7,23.13,9.66,41.8
+09675,Landkreis,Kitzingen,684.14,91287,Bayern,False,261,432,177,160,133.4,47.32,19.39,41.0
+09676,Landkreis,Miltenberg,715.58,127547,Bayern,False,99,205,45,30,178.2,16.07,3.53,22.0
+09677,Landkreis,Main-Spessart,1321.2,125282,Bayern,False,163,304,72,56,94.8,24.27,5.75,23.7
+09678,Landkreis,Schweinfurt,841.39,113977,Bayern,False,145,285,64,60,135.5,25.01,5.62,22.5
+09679,Landkreis,Würzburg,968.35,162216,Bayern,False,215,380,156,127,167.5,23.43,9.62,41.1
+09761,Kreisfreie Stadt,Augsburg,146.85,301105,Bayern,True,381,659,176,128,2050.4,21.89,5.85,26.7
+09762,Kreisfreie Stadt,Kaufbeuren,40.02,46193,Bayern,True,113,191,71,51,1154.2,41.35,15.37,37.2
+09763,Kreisfreie Stadt,Kempten (Allgäu),63.28,67645,Bayern,True,167,287,97,37,1069.0,42.43,14.34,33.8
+09764,Kreisfreie Stadt,Memmingen,70.11,44192,Bayern,True,121,188,69,56,630.3,42.54,15.61,36.7
+09771,Landkreis,Aichach-Friedberg,780.23,136803,Bayern,False,180,312,164,142,175.3,22.81,11.99,52.6
+09772,Landkreis,Augsburg,1070.74,262811,Bayern,False,324,560,281,150,245.4,21.31,10.69,50.2
+09773,Landkreis,Dillingen a.d.Donau,792.23,98899,Bayern,False,76,134,52,22,124.8,13.55,5.26,38.8
+09774,Landkreis,Günzburg,762.4,129846,Bayern,False,245,396,143,115,170.3,30.5,11.01,36.1
+09775,Landkreis,Neu-Ulm,515.84,183595,Bayern,False,314,538,187,147,355.9,29.3,10.19,34.8
+09776,Landkreis,Lindau (Bodensee),323.39,82411,Bayern,False,143,272,80,51,254.8,33.01,9.71,29.4
+09777,Landkreis,Ostallgäu,1394.44,142047,Bayern,False,332,563,130,99,101.9,39.63,9.15,23.1
+09778,Landkreis,Unterallgäu,1229.57,147255,Bayern,False,390,584,162,121,119.8,39.66,11.0,27.7
+09779,Landkreis,Donau-Ries,1274.57,135098,Bayern,False,179,351,95,70,106.0,25.98,7.03,27.1
+09780,Landkreis,Oberallgäu,1527.97,155413,Bayern,False,394,722,190,130,101.7,46.46,12.23,26.3
+10041,Regionalverband,Regionalverband Saarbrücken,410.95,333149,Saarland,False,295,531,167,141,810.7,15.94,5.01,31.5
+10042,Landkreis,Merzig-Wadern,557.11,108779,Saarland,False,89,181,68,46,195.3,16.64,6.25,37.6
+10043,Landkreis,Neunkirchen,249.8,133179,Saarland,False,78,164,54,49,533.1,12.31,4.05,32.9
+10044,Landkreis,Saarlouis,459.35,205129,Saarland,False,129,251,58,39,446.6,12.24,2.83,23.1
+10045,Landkreis,Saarpfalz-Kreis,418.28,144092,Saarland,False,156,310,112,82,344.5,21.51,7.77,36.1
+10046,Landkreis,St. Wendel,476.52,87813,Saarland,False,82,146,38,29,184.3,16.63,4.33,26.0
+11000,Kreisfreie Stadt,"Berlin, Stadt",891.12,3685265,Berlin,True,5200,7995,1345,1082,4135.5,21.69,3.65,16.8
+12051,Kreisfreie Stadt,"Brandenburg an der Havel, Stadt",229.73,74113,Brandenburg,True,72,141,66,42,322.6,19.03,8.91,46.8
+12052,Kreisfreie Stadt,"Cottbus, Stadt",165.61,95123,Brandenburg,True,106,177,71,50,574.4,18.61,7.46,40.1
+12053,Kreisfreie Stadt,"Frankfurt (Oder), Stadt",147.85,57107,Brandenburg,True,68,132,26,24,386.2,23.11,4.55,19.7
+12054,Kreisfreie Stadt,"Potsdam, Stadt",188.24,184754,Brandenburg,True,171,311,64,41,981.5,16.83,3.46,20.6
+12060,Landkreis,Barnim,1479.58,194169,Brandenburg,False,205,369,184,150,131.2,19.0,9.48,49.9
+12061,Landkreis,Dahme-Spreewald,2274.51,178793,Brandenburg,False,260,422,248,197,78.6,23.6,13.87,58.8
+12062,Landkreis,Elbe-Elster,1899.18,97967,Brandenburg,False,60,114,54,34,51.6,11.64,5.51,47.4
+12063,Landkreis,Havelland,1727.31,170834,Brandenburg,False,161,285,115,62,98.9,16.68,6.73,40.4
+12064,Landkreis,Märkisch-Oderland,2158.66,197817,Brandenburg,False,140,271,119,95,91.6,13.7,6.02,43.9
+12065,Landkreis,Oberhavel,1808.26,217690,Brandenburg,False,208,379,146,105,120.4,17.41,6.71,38.5
+12066,Landkreis,Oberspreewald-Lausitz,1223.48,107793,Brandenburg,False,122,219,101,95,88.1,20.32,9.37,46.1
+12067,Landkreis,Oder-Spree,2256.76,179817,Brandenburg,False,726,851,111,95,79.7,47.33,6.17,13.0
+12068,Landkreis,Ostprignitz-Ruppin,2526.39,99152,Brandenburg,False,149,258,116,96,39.2,26.02,11.7,45.0
+12069,Landkreis,Potsdam-Mittelmark,2592.03,221268,Brandenburg,False,217,409,134,104,85.4,18.48,6.06,32.8
+12070,Landkreis,Prignitz,2138.58,75595,Brandenburg,False,40,80,27,18,35.3,10.58,3.57,33.8
+12071,Landkreis,Spree-Neiße,1657.0,109635,Brandenburg,False,70,141,26,14,66.2,12.86,2.37,18.4
+12072,Landkreis,Teltow-Fläming,2104.2,177688,Brandenburg,False,208,355,159,139,84.4,19.98,8.95,44.8
+12073,Landkreis,Uckermark,3077.02,117432,Brandenburg,False,145,265,93,72,38.2,22.57,7.92,35.1
+13003,Kreisfreie Stadt,Rostock,181.38,205307,Mecklenburg-Vorpommern,True,223,420,156,117,1131.9,20.46,7.6,37.1
+13004,Kreisfreie Stadt,Schwerin,130.52,98308,Mecklenburg-Vorpommern,True,132,240,92,80,753.2,24.41,9.36,38.3
+13071,Landkreis,Mecklenburgische Seenplatte,5495.41,246318,Mecklenburg-Vorpommern,False,286,484,164,143,44.8,19.65,6.66,33.9
+13072,Landkreis,Landkreis Rostock,3431.06,218721,Mecklenburg-Vorpommern,False,266,489,241,220,63.7,22.36,11.02,49.3
+13073,Landkreis,Vorpommern-Rügen,3215.7,215203,Mecklenburg-Vorpommern,False,485,775,191,133,66.9,36.01,8.88,24.6
+13074,Landkreis,Nordwestmecklenburg,2127.1,156692,Mecklenburg-Vorpommern,False,175,317,173,151,73.7,20.23,11.04,54.6
+13075,Landkreis,Vorpommern-Greifswald,3946.18,224956,Mecklenburg-Vorpommern,False,222,403,173,151,57.0,17.91,7.69,42.9
+13076,Landkreis,Ludwigslust-Parchim,4766.6,208092,Mecklenburg-Vorpommern,False,188,342,187,159,43.7,16.44,8.99,54.7
+14511,Kreisfreie Stadt,"Chemnitz, Stadt",221.03,245618,Sachsen,True,307,541,200,146,1111.2,22.03,8.14,37.0
+14521,Landkreis,Erzgebirgskreis,1827.92,318394,Sachsen,False,285,497,114,74,174.2,15.61,3.58,22.9
+14522,Landkreis,Mittelsachsen,2116.85,296431,Sachsen,False,191,375,165,115,140.0,12.65,5.57,44.0
+14523,Landkreis,Vogtlandkreis,1412.39,219100,Sachsen,False,185,343,118,98,155.1,15.65,5.39,34.4
+14524,Landkreis,Zwickau,949.79,306793,Sachsen,False,429,764,193,131,323.0,24.9,6.29,25.3
+14612,Kreisfreie Stadt,"Dresden, Stadt",328.48,564904,Sachsen,True,583,1162,372,292,1719.8,20.57,6.59,32.0
+14625,Landkreis,Bautzen,2395.59,292608,Sachsen,False,263,474,161,119,122.1,16.2,5.5,34.0
+14626,Landkreis,Görlitz,2111.4,243958,Sachsen,False,177,327,84,45,115.5,13.4,3.44,25.7
+14627,Landkreis,Meißen,1454.58,239221,Sachsen,False,196,377,205,177,164.5,15.76,8.57,54.4
+14628,Landkreis,Sächsische Schweiz-Osterzgebirge,1654.25,243996,Sachsen,False,210,398,149,83,147.5,16.31,6.11,37.4
+14713,Kreisfreie Stadt,"Leipzig, Stadt",297.8,611850,Sachsen,True,776,1451,302,231,2054.6,23.71,4.94,20.8
+14729,Landkreis,Leipzig,1651.27,260127,Sachsen,False,238,447,173,123,157.5,17.18,6.65,38.7
+14730,Landkreis,Nordsachsen,2028.54,199422,Sachsen,False,167,301,167,138,98.3,15.09,8.37,55.5
+15001,Kreisfreie Stadt,"Dessau-Roßlau, Stadt",245.78,75402,Sachsen-Anhalt,True,64,132,37,30,306.8,17.51,4.91,28.0
+15002,Kreisfreie Stadt,"Halle (Saale), Stadt",135.56,226767,Sachsen-Anhalt,True,175,351,131,107,1672.8,15.48,5.78,37.3
+15003,Kreisfreie Stadt,"Magdeburg, Landeshauptstadt",201.68,244329,Sachsen-Anhalt,True,273,564,234,188,1211.5,23.08,9.58,41.5
+15081,Landkreis,Altmarkkreis Salzwedel,2304.44,79980,Sachsen-Anhalt,False,69,143,66,50,34.7,17.88,8.25,46.2
+15082,Landkreis,Anhalt-Bitterfeld,1461.45,153035,Sachsen-Anhalt,False,165,283,103,70,104.7,18.49,6.73,36.4
+15083,Landkreis,Börde,2376.86,167924,Sachsen-Anhalt,False,198,348,175,147,70.6,20.72,10.42,50.3
+15084,Landkreis,Burgenlandkreis,1419.92,173684,Sachsen-Anhalt,False,163,291,137,114,122.3,16.75,7.89,47.1
+15085,Landkreis,Harz,2110.4,205484,Sachsen-Anhalt,False,227,429,149,114,97.4,20.88,7.25,34.7
+15086,Landkreis,Jerichower Land,1589.38,88509,Sachsen-Anhalt,False,52,91,44,40,55.7,10.28,4.97,48.4
+15087,Landkreis,Mansfeld-Südharz,1456.33,129029,Sachsen-Anhalt,False,127,247,94,49,88.6,19.14,7.29,38.1
+15088,Landkreis,Saalekreis,1440.45,182451,Sachsen-Anhalt,False,161,289,104,91,126.7,15.84,5.7,36.0
+15089,Landkreis,Salzlandkreis,1433.6,180771,Sachsen-Anhalt,False,145,279,138,94,126.1,15.43,7.63,49.5
+15090,Landkreis,Stendal,2436.21,106538,Sachsen-Anhalt,False,166,305,97,62,43.7,28.63,9.1,31.8
+15091,Landkreis,Wittenberg,1942.78,121694,Sachsen-Anhalt,False,60,110,54,41,62.6,9.04,4.44,49.1
+16051,Kreisfreie Stadt,"Erfurt, Stadt",269.91,218793,Thüringen,True,296,537,158,121,810.6,24.54,7.22,29.4
+16052,Kreisfreie Stadt,"Gera, Stadt",152.18,95608,Thüringen,True,119,237,99,88,628.3,24.79,10.35,41.8
+16053,Kreisfreie Stadt,"Jena, Stadt",114.77,109725,Thüringen,True,201,329,58,50,956.0,29.98,5.29,17.6
+16054,Kreisfreie Stadt,"Suhl, Stadt",141.62,34685,Thüringen,True,48,80,31,25,244.9,23.06,8.94,38.8
+16055,Kreisfreie Stadt,"Weimar, Stadt",84.47,65954,Thüringen,True,118,194,52,40,780.8,29.41,7.88,26.8
+16061,Landkreis,Eichsfeld,1002.32,103694,Thüringen,False,105,222,75,54,103.5,21.41,7.23,33.8
+16062,Landkreis,Nordhausen,713.91,80762,Thüringen,False,89,161,109,93,113.1,19.94,13.5,67.7
+16063,Landkreis,Wartburgkreis,1367.16,154957,Thüringen,False,174,344,109,92,113.3,22.2,7.03,31.7
+16064,Landkreis,Unstrut-Hainich-Kreis,924.41,94613,Thüringen,False,76,134,74,53,102.3,14.16,7.82,55.2
+16065,Landkreis,Kyffhäuserkreis,1037.9,71738,Thüringen,False,41,85,37,26,69.1,11.85,5.16,43.5
+16066,Landkreis,Schmalkalden-Meiningen,1251.21,120214,Thüringen,False,140,248,96,84,96.1,20.63,7.99,38.7
+16067,Landkreis,Gotha,936.08,135838,Thüringen,False,143,262,129,86,145.1,19.29,9.5,49.2
+16068,Landkreis,Sömmerda,806.88,67693,Thüringen,False,44,82,32,28,83.9,12.11,4.73,39.0
+16069,Landkreis,Hildburghausen,938.42,59987,Thüringen,False,59,113,39,30,63.9,18.84,6.5,34.5
+16070,Landkreis,Ilm-Kreis,805.11,106657,Thüringen,False,138,226,96,82,132.5,21.19,9.0,42.5
+16071,Landkreis,Weimarer Land,804.48,82392,Thüringen,False,108,207,101,72,102.4,25.12,12.26,48.8
+16072,Landkreis,Sonneberg,460.85,54964,Thüringen,False,45,88,30,10,119.3,16.01,5.46,34.1
+16073,Landkreis,Saalfeld-Rudolstadt,1008.78,100105,Thüringen,False,110,204,66,52,99.2,20.38,6.59,32.4
+16074,Landkreis,Saale-Holzland-Kreis,815.24,83342,Thüringen,False,113,211,123,96,102.2,25.32,14.76,58.3
+16075,Landkreis,Saale-Orla-Kreis,1151.31,77341,Thüringen,False,134,224,143,133,67.2,28.96,18.49,63.8
+16076,Landkreis,Greiz,845.97,93707,Thüringen,False,51,99,46,44,110.8,10.56,4.91,46.5
+16077,Landkreis,Altenburger Land,569.42,87508,Thüringen,False,70,123,54,30,153.7,14.06,6.17,43.9
