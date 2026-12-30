@@ -1,0 +1,10 @@
+# The same colours as in the notebook: grey for context, one blue for the focus
+[theme]
+base = "light"
+primaryColor = "#0072B2"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7F8"
+textColor = "#2C3E50"
+blueTextColor = "#0072B2"
+grayTextColor = "#6B757B"
+yellowTextColor = "#8A6D1B"

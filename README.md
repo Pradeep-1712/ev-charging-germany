@@ -12,12 +12,26 @@ where they are, how fast they are, who runs them and whether you can pay by card
 - Large operators choose a speed. Of the 20 largest, 7 are almost only fast and 12 almost only normal.
 - About 98% of new fast stations take credit or debit cards, but only about a quarter of new normal ones.
 
+## Dashboard
+
+A Streamlit app with three pages. Each page answers one question of an EV driver:
+
+| Page | What you see | Filters |
+|---|---|---|
+| **How good is charging where you live?** | Normal and fast charging points per resident, compared with other districts, and a map | State, district, comparison group, speed on the map |
+| **Who runs the stations near you?** | The ten largest operators and how much the district depends on one company | State, district, charging speed |
+| **Can you pay by card?** | Card payment at new stations since 2022, and in the ten biggest places | State, city or rural |
+
 ## Files
 
 | File | What it does |
 |---|---|
 | `01_prepare_data.ipynb` | Cleans the charging register and joins it with the population of the 400 districts |
 | `02_analysis.ipynb` | First look at the data, then 11 questions, each with a chart and an answer |
+| `app.py` | Starts the dashboard and its navigation |
+| `app_pages/` | The three pages of the dashboard |
+| `utils.py` | Data loading, filters and chart style that the pages share |
+| `.streamlit/config.toml` | Colours of the dashboard |
 | `data/` | The two original files and the two cleaned tables |
 
 GitHub does not show the interactive Plotly charts. To see them, run the notebooks as described below.
@@ -28,6 +42,17 @@ The project was made with Python 3.14.
 
 ```bash
 pip install -r requirements.txt
+```
+
+**Dashboard:**
+
+```bash
+streamlit run app.py
+```
+
+**Notebooks:**
+
+```bash
 jupyter notebook
 ```
 
