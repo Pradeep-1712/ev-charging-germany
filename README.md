@@ -1,5 +1,7 @@
 # EV charging in Germany: where you live decides how good your charging is
 
+**Open the dashboard: [ev-charging-germany.streamlit.app](https://ev-charging-germany.streamlit.app)**
+
 Final project for *Python for Data Analysis & Visualization* (winter semester 2026/27).
 
 The project looks at 120,108 public charging stations in Germany from the view of an EV driver:
